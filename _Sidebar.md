@@ -1,1 +1,0 @@
-![VSCode VDF](https://github.com/cooolbros/vscode-vdf/blob/main/icon.png?raw=true)
